@@ -125,8 +125,9 @@ Low: ~47%
 ## 🚀 How to Run the Project
 #### 1. Setup Environment
 ```bash
-Bashgit clone <your-repo>
-cd support-ticket-classifier
+git clone https://github.com/jovinryan20/FUTURE_ML_02.git
+cd FUTURE_ML_02
+
 ```
 #### 2. Create virtual environment
 ```bash
